@@ -25,10 +25,6 @@ Problem: Simple Church leaders simple interface for group resources and manageme
 4. Track commitments week to week.
 
 
-Problem: Identify and bulk communicate to groups and invite to trainings
--------------------------------------------------
-1. 
-
 
 Problem: Create communication and RSVP event tools
 --------------------------------------------------
