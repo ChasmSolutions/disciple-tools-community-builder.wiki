@@ -16,4 +16,11 @@ Problem: Simple Church leaders simple interface for group resources and manageme
 3. Share prayer requests.
 4. Track commitments week to week.
 
+Problem: 
+--------------------------------------------
+
+
+Problem: 
+--------------------------------------------
+
 
