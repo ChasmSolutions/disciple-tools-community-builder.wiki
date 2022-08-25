@@ -12,4 +12,8 @@ Problem: Routing and connecting new contacts
 Problem: Simple Church leaders simple interface for group resources and management
 --------------------------------------------
 1. Simple church leaders currently use a website with 3/3 content to guide their group weekly. 
-2. They face coordination challenges ...
+2. Schedule meetings. They face coordination challenges to get everyone to meet and who is coming each week. These simple churches are often not fully mature and are in progress towards deep commitment to each other. 
+3. Share prayer requests.
+4. Track commitments week to week.
+
+
