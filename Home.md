@@ -1,0 +1,14 @@
+# Plugin Use-case and Problem to Address
+
+A US church that evolved into a disciple making movement of 500+ simple churches throughout the city. They do not have high security challenges. 
+
+Problem: Routing and connecting new contacts
+--------------------------------------------
+1. They have a high volume of new contacts coming from digital outreach, word of mouth, and other sources. 
+2. They need to communicate and connect those new contacts with trainings or gatherings. 
+3. They need to display what trainings are open for joining.
+4. They need to communicate with leaders of groups and trainings that a contact is being sent to them.
+
+Problem: Simple Church leaders simple interface for group resources and management
+--------------------------------------------
+1. Simple church leaders currently use a website with 3/3 content
