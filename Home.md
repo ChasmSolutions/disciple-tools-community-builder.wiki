@@ -1,3 +1,4 @@
+# Community Builder
 # Plugin Use-case and Problem to Address
 --------------------------------------------
 --------------------------------------------
@@ -9,7 +10,7 @@ If reduced to a few words, DT need an improvement on its ability to facilitate c
 A US church that evolved into a disciple making movement of 500+ simple churches throughout the city. They do not have high security challenges. 
 
 
-Problem: Routing and connecting new contacts
+Problem: Integrating Contacts into Events
 --------------------------------------------
 1. They have a high volume of new contacts coming from digital outreach, word of mouth, and other sources. 
 2. They need to communicate and connect those new contacts with trainings or gatherings. 
